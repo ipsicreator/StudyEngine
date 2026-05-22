@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-3Light.woff');
+@import url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-5Medium.woff');
+@import url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-8Heavy.woff');
+
+:root {
+  /* suprima Premium Palette */
+  --suprima-burgundy: #8B1A1A;
+  --suprima-burgundy-light: #A13A3A;
+  --suprima-burgundy-dark: #6B1414;
+  
+  --suprima-cream: #FFFBF5;
+  --suprima-cream-dark: #F9F3E9;
+  
+  --suprima-gold: #B45309; /* Deep Orange/Gold from previous design */
+  --suprima-gold-light: #D97706;
+  
+  --text-main: #1A1A1A;
+  --text-dim: #6B7280;
+  --text-light: #9CA3AF;
+  
+  --border-light: #ECE0D1;
+  --border-dim: #F3F4F6;
+
+  /* Fixed Tablet Layout Standard */
+  --fixed-width: 1024px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: text !important;
+}
+
+body {
+  background-color: var(--suprima-cream);
+  background-image: 
+    radial-gradient(at 0% 0%, hsla(30, 80%, 95%, 1) 0, transparent 50%), 
+    radial-gradient(at 50% 0%, hsla(20, 70%, 94%, 1) 0, transparent 50%), 
+    radial-gradient(at 100% 0%, hsla(40, 80%, 95%, 1) 0, transparent 50%);
+  color: var(--text-main);
+  font-family: 'S-CoreDream-5Medium', 'Outfit', -apple-system, sans-serif;
+  letter-spacing: -0.05em;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  min-width: var(--fixed-width);
+  overflow-x: auto;
+}
+
+#root-wrapper {
+  width: var(--fixed-width);
+  max-width: var(--fixed-width);
+  margin: 0 auto;
+  min-height: 100vh;
+  position: relative;
+  overflow: visible;
+}
+
+#diagnosis-wrapper {
+  width: 100%;
+  max-width: 1150px;
+}
+
+.v-container {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+/* Premium Typography Utilities */
+.heading-premium {
+  font-family: 'S-CoreDream-8Heavy', sans-serif;
+  letter-spacing: -0.06em;
+  line-height: 1.1;
+  color: var(--text-main);
+}
+
+.text-burgundy { color: var(--suprima-burgundy); }
+.text-gold { color: var(--suprima-gold); }
+
+/* Common Premium Glass Card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--border-light);
+  border-radius: 32px;
+  padding: 40px;
+  box-shadow: 0 30px 60px -12px rgba(139, 26, 26, 0.08), 0 18px 36px -18px rgba(0, 0, 0, 0.1);
+}
+
+/* Premium Button */
+.btn-premium {
+  background: var(--suprima-burgundy);
+  color: white;
+  padding: 18px 40px;
+  border-radius: 16px;
+  font-weight: 800;
+  font-size: 1.1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 10px 20px -5px rgba(139, 26, 26, 0.3);
+}
+
+.btn-premium:hover {
+  background: var(--suprima-burgundy-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 15px 30px -5px rgba(139, 26, 26, 0.4);
+}
+
+.btn-premium:active {
+  transform: translateY(0);
+}
+
+/* Custom Scrollbar for Premium Feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--suprima-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-light);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-light);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+

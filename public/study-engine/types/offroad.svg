@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="220" viewBox="0 0 520 220" fill="none">
+  <defs>
+    <linearGradient id="g" x1="70" y1="70" x2="470" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#121214" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#781919" stop-opacity="0.86"/>
+    </linearGradient>
+    <linearGradient id="terrain" x1="120" y1="175" x2="420" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#781919" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#121214" stop-opacity="0.03"/>
+    </linearGradient>
+    <filter id="s" x="0" y="0" width="520" height="220" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#s)">
+    <rect x="28" y="24" width="464" height="172" rx="22" fill="white" fill-opacity="0.88"/>
+    <rect x="28" y="24" width="464" height="172" rx="22" stroke="#121214" stroke-opacity="0.10"/>
+  </g>
+
+  <!-- scene: contour terrain + compass (explore & transform) -->
+  <path d="M126 172C178 152 220 148 260 148C312 148 356 158 410 172" stroke="url(#terrain)" stroke-width="22" stroke-linecap="round"/>
+  <path d="M136 160C190 140 222 136 260 136C308 136 344 144 394 160" stroke="#121214" stroke-opacity="0.08" stroke-width="6" stroke-linecap="round"/>
+  <path d="M148 150C204 130 236 126 260 126C296 126 330 132 380 150" stroke="#121214" stroke-opacity="0.06" stroke-width="4" stroke-linecap="round"/>
+  <!-- compass -->
+  <circle cx="96" cy="114" r="18" fill="white" fill-opacity="0.65" stroke="#121214" stroke-opacity="0.18" stroke-width="3"/>
+  <path d="M96 100L104 122L96 118L88 122L96 100Z" fill="#781919" fill-opacity="0.55"/>
+  <path d="M96 126V132" stroke="#121214" stroke-opacity="0.14" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- offroad silhouette (rugged + higher clearance + terrain + roof rack) -->
+  <path d="M104 156C142 144 170 166 206 154C244 142 270 170 304 156C340 142 362 166 402 154" stroke="#121214" stroke-opacity="0.16" stroke-width="7" stroke-linecap="round"/>
+  <path d="M116 150H416" stroke="#121214" stroke-opacity="0.22" stroke-width="7" stroke-linecap="round"/>
+  <path d="M146 148C174 112 216 92 266 92C324 92 364 114 404 140" stroke="url(#g)" stroke-width="7" stroke-linecap="round"/>
+  <!-- roof rack -->
+  <path d="M214 110H316" stroke="#121214" stroke-opacity="0.16" stroke-width="8" stroke-linecap="round"/>
+  <path d="M224 104H306" stroke="#121214" stroke-opacity="0.12" stroke-width="4" stroke-linecap="round"/>
+  <path d="M232 98H298" stroke="#121214" stroke-opacity="0.10" stroke-width="3" stroke-linecap="round"/>
+  <!-- rugged zig -->
+  <path d="M214 122L234 106L254 122L274 106L294 122" stroke="#121214" stroke-opacity="0.16" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="194" cy="150" r="15" fill="white" stroke="#121214" stroke-opacity="0.42" stroke-width="4"/>
+  <circle cx="356" cy="150" r="15" fill="white" stroke="#121214" stroke-opacity="0.42" stroke-width="4"/>
+
+  <text x="60" y="70" fill="#121214" fill-opacity="0.60" font-family="system-ui, -apple-system, Segoe UI, Roboto, Pretendard, sans-serif" font-size="14" letter-spacing="3">OFFROAD</text>
+  <text x="60" y="98" fill="#121214" font-family="system-ui, -apple-system, Segoe UI, Roboto, Pretendard, sans-serif" font-size="22" font-weight="800">오프로드형</text>
+  <text x="170" y="98" fill="#121214" fill-opacity="0.62" font-family="system-ui, -apple-system, Segoe UI, Roboto, Pretendard, sans-serif" font-size="18" font-weight="700">( 탐구·변환형)</text>
+</svg>

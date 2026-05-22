@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="220" viewBox="0 0 520 220" fill="none">
+  <defs>
+    <linearGradient id="g" x1="80" y1="90" x2="470" y2="150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#121214" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#8E4912" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="track" x1="120" y1="170" x2="420" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8E4912" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#121214" stop-opacity="0.03"/>
+    </linearGradient>
+    <filter id="s" x="0" y="0" width="520" height="220" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#s)">
+    <rect x="28" y="24" width="464" height="172" rx="22" fill="white" fill-opacity="0.88"/>
+    <rect x="28" y="24" width="464" height="172" rx="22" stroke="#121214" stroke-opacity="0.10"/>
+  </g>
+
+  <!-- scene: start line + speedometer (real battle) -->
+  <path d="M134 170C200 152 236 150 270 150C312 150 350 156 406 170" stroke="url(#track)" stroke-width="22" stroke-linecap="round"/>
+  <!-- start line -->
+  <path d="M168 154V184" stroke="#121214" stroke-opacity="0.14" stroke-width="6" stroke-linecap="round"/>
+  <path d="M184 154V184" stroke="#121214" stroke-opacity="0.10" stroke-width="6" stroke-linecap="round"/>
+  <!-- speedometer -->
+  <path d="M96 114C116 98 140 90 166 90C192 90 214 98 232 112" stroke="#121214" stroke-opacity="0.18" stroke-width="6" stroke-linecap="round"/>
+  <path d="M166 92L186 110" stroke="#8E4912" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- sports silhouette (very low + wedge nose + aggressive speed) -->
+  <path d="M126 150H414" stroke="#121214" stroke-opacity="0.20" stroke-width="6" stroke-linecap="round"/>
+  <!-- wedge body -->
+  <path d="M150 148C186 120 234 110 292 112C340 114 376 124 404 134" stroke="url(#g)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M180 138C214 122 246 118 292 118" stroke="#121214" stroke-opacity="0.14" stroke-width="4" stroke-linecap="round"/>
+  <!-- spoiler line -->
+  <path d="M372 124H404" stroke="#121214" stroke-opacity="0.14" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="206" cy="150" r="14" fill="white" stroke="#121214" stroke-opacity="0.42" stroke-width="4"/>
+  <circle cx="350" cy="150" r="14" fill="white" stroke="#121214" stroke-opacity="0.42" stroke-width="4"/>
+  <!-- speed lines (stronger) -->
+  <path d="M96 132H156" stroke="#121214" stroke-opacity="0.18" stroke-width="5" stroke-linecap="round"/>
+  <path d="M84 146H156" stroke="#121214" stroke-opacity="0.14" stroke-width="5" stroke-linecap="round"/>
+  <path d="M96 160H156" stroke="#121214" stroke-opacity="0.10" stroke-width="5" stroke-linecap="round"/>
+
+  <text x="60" y="70" fill="#121214" fill-opacity="0.60" font-family="system-ui, -apple-system, Segoe UI, Roboto, Pretendard, sans-serif" font-size="14" letter-spacing="3">SPORTS</text>
+  <text x="60" y="98" fill="#121214" font-family="system-ui, -apple-system, Segoe UI, Roboto, Pretendard, sans-serif" font-size="22" font-weight="800">스포츠카형</text>
+  <text x="188" y="98" fill="#121214" fill-opacity="0.62" font-family="system-ui, -apple-system, Segoe UI, Roboto, Pretendard, sans-serif" font-size="18" font-weight="700">( 실전·승부형)</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="220" viewBox="0 0 520 220" fill="none">
+  <defs>
+    <linearGradient id="g" x1="70" y1="70" x2="460" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#121214" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#121214" stop-opacity="0.70"/>
+    </linearGradient>
+    <linearGradient id="map" x1="120" y1="170" x2="420" y2="110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#121214" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#121214" stop-opacity="0.02"/>
+    </linearGradient>
+    <filter id="s" x="0" y="0" width="520" height="220" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#s)">
+    <rect x="28" y="24" width="464" height="172" rx="22" fill="white" fill-opacity="0.88"/>
+    <rect x="28" y="24" width="464" height="172" rx="22" stroke="#121214" stroke-opacity="0.10"/>
+  </g>
+
+  <!-- scene: intersection / connected map nodes (understanding & connection) -->
+  <path d="M140 170C176 154 216 150 260 150C320 150 364 160 396 170" stroke="url(#map)" stroke-width="22" stroke-linecap="round"/>
+  <path d="M160 156C198 124 232 112 260 112C292 112 328 126 364 152" stroke="#121214" stroke-opacity="0.10" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="200" cy="132" r="6" fill="#121214" fill-opacity="0.18"/>
+  <circle cx="260" cy="112" r="6" fill="#121214" fill-opacity="0.18"/>
+  <circle cx="332" cy="136" r="6" fill="#121214" fill-opacity="0.18"/>
+  <path d="M206 132L254 112" stroke="#121214" stroke-opacity="0.18" stroke-width="4" stroke-linecap="round"/>
+  <path d="M266 112L326 136" stroke="#121214" stroke-opacity="0.18" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- suv silhouette (boxy + higher roof + "connected" blocks) -->
+  <path d="M108 148H420" stroke="#121214" stroke-opacity="0.22" stroke-width="6" stroke-linecap="round"/>
+  <path d="M140 146C160 114 206 92 262 92C324 92 372 114 404 140" stroke="url(#g)" stroke-width="6" stroke-linecap="round"/>
+  <!-- box roof -->
+  <path d="M184 120H332" stroke="#121214" stroke-opacity="0.18" stroke-width="12" stroke-linecap="round"/>
+  <path d="M178 120C178 120 162 132 156 146" stroke="#121214" stroke-opacity="0.14" stroke-width="6" stroke-linecap="round"/>
+  <path d="M336 120C352 126 374 132 402 140" stroke="#121214" stroke-opacity="0.14" stroke-width="6" stroke-linecap="round"/>
+  <!-- link motif -->
+  <circle cx="252" cy="106" r="6" fill="#121214" fill-opacity="0.18"/>
+  <circle cx="272" cy="106" r="6" fill="#121214" fill-opacity="0.18"/>
+  <path d="M258 106H266" stroke="#121214" stroke-opacity="0.22" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="194" cy="148" r="14" fill="white" stroke="#121214" stroke-opacity="0.42" stroke-width="4"/>
+  <circle cx="354" cy="148" r="14" fill="white" stroke="#121214" stroke-opacity="0.42" stroke-width="4"/>
+
+  <text x="60" y="70" fill="#121214" fill-opacity="0.60" font-family="system-ui, -apple-system, Segoe UI, Roboto, Pretendard, sans-serif" font-size="14" letter-spacing="3">SUV</text>
+  <text x="60" y="98" fill="#121214" font-family="system-ui, -apple-system, Segoe UI, Roboto, Pretendard, sans-serif" font-size="22" font-weight="800">SUV형</text>
+  <text x="132" y="98" fill="#121214" fill-opacity="0.62" font-family="system-ui, -apple-system, Segoe UI, Roboto, Pretendard, sans-serif" font-size="18" font-weight="700">( 이해·연결형)</text>
+</svg>

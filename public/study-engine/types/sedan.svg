@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="220" viewBox="0 0 520 220" fill="none">
+  <defs>
+    <linearGradient id="g" x1="70" y1="60" x2="450" y2="160" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#121214" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#121214" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="road" x1="120" y1="160" x2="400" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#121214" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#121214" stop-opacity="0.02"/>
+    </linearGradient>
+    <filter id="s" x="0" y="0" width="520" height="220" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <!-- editorial card -->
+  <g filter="url(#s)">
+    <rect x="28" y="24" width="464" height="172" rx="22" fill="white" fill-opacity="0.88"/>
+    <rect x="28" y="24" width="464" height="172" rx="22" stroke="#121214" stroke-opacity="0.10"/>
+  </g>
+
+  <!-- scene: straight road + checklist (basic & accumulation) -->
+  <path d="M126 172C182 150 224 144 260 144C304 144 346 152 410 172" stroke="url(#road)" stroke-width="22" stroke-linecap="round"/>
+  <path d="M146 170C196 152 232 150 260 150C294 150 330 156 392 170" stroke="#121214" stroke-opacity="0.10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M220 165H300" stroke="#121214" stroke-opacity="0.10" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 10"/>
+  <!-- checklist marks -->
+  <path d="M86 112H116" stroke="#121214" stroke-opacity="0.18" stroke-width="4" stroke-linecap="round"/>
+  <path d="M86 128H116" stroke="#121214" stroke-opacity="0.14" stroke-width="4" stroke-linecap="round"/>
+  <path d="M86 144H116" stroke="#121214" stroke-opacity="0.10" stroke-width="4" stroke-linecap="round"/>
+  <path d="M72 112L78 118L90 104" stroke="#121214" stroke-opacity="0.22" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- calm sedan silhouette (abstract + long wheelbase) -->
+  <path d="M118 156H416" stroke="#121214" stroke-opacity="0.24" stroke-width="6" stroke-linecap="round"/>
+  <path d="M132 156C154 130 198 112 262 112C324 112 372 128 404 152" stroke="url(#g)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M170 144C196 124 224 118 262 118C300 118 330 126 354 140" stroke="#121214" stroke-opacity="0.16" stroke-width="4" stroke-linecap="round"/>
+  <!-- simple cabin + trunk line -->
+  <path d="M186 144H318" stroke="#121214" stroke-opacity="0.12" stroke-width="8" stroke-linecap="round"/>
+  <path d="M318 144C336 144 356 146 372 152" stroke="#121214" stroke-opacity="0.10" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="194" cy="156" r="14" fill="white" stroke="#121214" stroke-opacity="0.42" stroke-width="4"/>
+  <circle cx="346" cy="156" r="14" fill="white" stroke="#121214" stroke-opacity="0.42" stroke-width="4"/>
+
+  <!-- label -->
+  <text x="60" y="70" fill="#121214" fill-opacity="0.60" font-family="system-ui, -apple-system, Segoe UI, Roboto, Pretendard, sans-serif" font-size="14" letter-spacing="3">SEDAN</text>
+  <text x="60" y="98" fill="#121214" font-family="system-ui, -apple-system, Segoe UI, Roboto, Pretendard, sans-serif" font-size="22" font-weight="800">세단형</text>
+  <text x="144" y="98" fill="#121214" fill-opacity="0.62" font-family="system-ui, -apple-system, Segoe UI, Roboto, Pretendard, sans-serif" font-size="18" font-weight="700">( 기본기·누적형)</text>
+</svg>
