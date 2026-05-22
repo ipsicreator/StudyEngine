@@ -14,6 +14,8 @@ type ApplyForm = {
   email: string;
 };
 
+const EBOOK_PDF_PATH = "/ebooks/입시DNA프리즘_학습엔진분석_출판형.pdf";
+
 export default function StudyEngineEbookApplyPage() {
   const links = useMemo(() => getStudyEngineLinks(), []);
   const [form, setForm] = useState<ApplyForm>({
@@ -33,14 +35,12 @@ export default function StudyEngineEbookApplyPage() {
       return;
     }
 
-    // PocketBase pending: keep UX-only by default.
     if (submitMode !== "server") {
       if (links.ebookApplyUrl) window.open(links.ebookApplyUrl, "_blank", "noopener,noreferrer");
       else window.location.href = "/study-engine/consult";
       return;
     }
 
-    // If you later want server-side storage, reuse consult endpoint.
     const res = await fetch("/api/study-engine/consult", {
       method: "POST",
       headers: { "content-type": "application/json" },
@@ -59,7 +59,7 @@ export default function StudyEngineEbookApplyPage() {
       .catch(() => null);
 
     if (!res?.ok) {
-      alert("접수에 실패했습니다. 잠시 후 다시 시도해주세요.");
+      alert("접수에 실패했습니다. 잠시 후 다시 시도해 주세요.");
       return;
     }
 
@@ -72,15 +72,15 @@ export default function StudyEngineEbookApplyPage() {
       <header className={styles.header}>
         <div className={styles.brandRow}>
           <img className={styles.logo} src="/suprema-logo.png" alt="대치수프리마 suprima" />
-          <div className={styles.brandText}>학습엔진 · 이북 신청</div>
+          <div className={styles.brandText}>학습엔진 | 이북 신청</div>
         </div>
       </header>
 
       <section className={styles.card}>
         <div className={styles.resultHeader}>
-          <div className={styles.kicker}>이북 신청</div>
+          <div className={styles.kicker}>EBOOK</div>
           <h1 className={styles.resultTitle}>출판형 PDF 신청</h1>
-          <div className={styles.caption}>이북은 시작점입니다. 진단→상담으로 연결될 때 의미가 생깁니다.</div>
+          <div className={styles.caption}>신청 후 약식진단 → 결과리포트 → 상담까지 연결됩니다.</div>
         </div>
 
         <div className={styles.formGrid}>
@@ -98,15 +98,15 @@ export default function StudyEngineEbookApplyPage() {
           </label>
           <label className={styles.field}>
             <div className={styles.fieldLabel}>학교(초/중)</div>
-            <input className={styles.input} value={form.school_name} onChange={(e) => setForm((p) => ({ ...p, school_name: e.target.value }))} placeholder="예) ○○초 / ○○중" />
+            <input className={styles.input} value={form.school_name} onChange={(e) => setForm((p) => ({ ...p, school_name: e.target.value }))} placeholder="예: 대치초 / 대치중" />
           </label>
           <label className={styles.field}>
             <div className={styles.fieldLabel}>학년</div>
-            <input className={styles.input} value={form.grade} onChange={(e) => setForm((p) => ({ ...p, grade: e.target.value }))} placeholder="예) 초5 / 초6 / 중1" />
+            <input className={styles.input} value={form.grade} onChange={(e) => setForm((p) => ({ ...p, grade: e.target.value }))} placeholder="예: 초6 / 중1" />
           </label>
           <label className={styles.field}>
             <div className={styles.fieldLabel}>이메일</div>
-            <input className={styles.input} value={form.email} onChange={(e) => setForm((p) => ({ ...p, email: e.target.value }))} placeholder="선택" />
+            <input className={styles.input} value={form.email} onChange={(e) => setForm((p) => ({ ...p, email: e.target.value }))} placeholder="선택 입력" />
           </label>
         </div>
 
@@ -114,14 +114,14 @@ export default function StudyEngineEbookApplyPage() {
           <button className={styles.navBtnPrimary} onClick={submit}>
             이북 신청하기
           </button>
+          <a className={styles.secondary} href={EBOOK_PDF_PATH} target="_blank" rel="noreferrer" download>
+            PDF 다운로드
+          </a>
           {links.instagramUrl ? (
             <a className={styles.secondary} href={links.instagramUrl} target="_blank" rel="noreferrer">
               인스타 영상 보기
             </a>
           ) : null}
-          <a className={styles.secondary} href="/ebooks/입시DNA프리즘_학습엔진분석_출판형.pdf" target="_blank" rel="noreferrer">
-            샘플 PDF 보기
-          </a>
         </div>
 
         <div className={styles.actions} style={{ marginTop: 10 }}>
@@ -129,7 +129,7 @@ export default function StudyEngineEbookApplyPage() {
             약식진단 시작
           </Link>
           <Link className={styles.secondary} href="/study-engine">
-            학습엔진 홈
+            홈으로
           </Link>
         </div>
 
