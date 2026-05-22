@@ -47,3 +47,5 @@ output_assets/
 outputs/
 consultant-app/dist/
 .cache/
+.ssh/
+.local-ssh/
